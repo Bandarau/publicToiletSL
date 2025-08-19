@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My Toilet Finder</string>
+    <string name="google_maps_key">AIzaSyAfPUP0qq--O33HTYqDlMVEAbzmBqkx-8E</string>
+
+    <string-array name="toilet_types">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Unisex</item>
+    </string-array>
+
+</resources>

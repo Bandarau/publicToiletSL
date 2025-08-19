@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/app_back">
+
+    <!-- Toilet Image -->
+    <ImageView
+        android:id="@+id/toilet_image"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/unnamed" />
+
+    <!-- Toilet Name -->
+    <TextView
+        android:id="@+id/toilet_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toilet_image"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="15dp"
+        android:text="Toilet Name"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Toilet Type -->
+    <TextView
+        android:id="@+id/toilet_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toilet_name"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="5dp"
+        android:text="Type: Male"
+        android:textSize="16sp" />
+
+    <!-- Clean Status -->
+    <TextView
+        android:id="@+id/clean_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toilet_type"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="5dp"
+        android:text="✅ Clean"
+        android:textColor="@android:color/holo_green_dark"
+        android:textSize="16sp" />
+
+    <!-- Rating Bar -->
+    <RatingBar
+        android:id="@+id/toilet_rating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/clean_status"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="10dp"
+        android:numStars="5"
+        android:stepSize="1.0" />
+
+    <!-- Comment Box -->
+    <EditText
+        android:id="@+id/toilet_comment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toilet_rating"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginTop="15dp"
+        android:hint="Leave a comment..."
+        android:inputType="textMultiLine"
+        android:gravity="top"
+        android:minLines="3" />
+
+    <!-- Submit Review -->
+    <Button
+        android:id="@+id/submit_rating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toilet_comment"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#2755B0"
+        android:text="Submit"
+        android:textColor="@android:color/white" />
+
+    <!-- View All Reviews -->
+    <Button
+        android:id="@+id/btn_view_reviews"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/submit_rating"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#FF9800"
+        android:text="View Reviews"
+        android:textColor="@android:color/white" />
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:menu="@menu/bottom_nav_menu" />
+
+</RelativeLayout>
